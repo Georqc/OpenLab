@@ -1,0 +1,21 @@
+/* General Styling */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  /* background-color: #faf9f6; */
+  background-color: #ffffff;
+  font-family: "Noto Sans", sans-serif;
+  color: black;
+  margin: 0;
+}
+
+#root {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
